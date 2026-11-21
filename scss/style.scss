@@ -1,0 +1,78 @@
+// Variables
+$negro: #111111;
+$gris: #222222;
+$rojo: #e50914;
+$blanco: #ffffff;
+
+$titulos: 'Montserrat', sans-serif;
+$texto: 'Open Sans', sans-serif;
+
+// Mobile first
+body { 
+    background-color: $negro;
+    color: $blanco;
+    font-family: $texto;
+}
+
+// Header
+.header {
+    background-color: $blanco;
+    padding: 15px;
+
+    // Logo a la izq e iconos a la drch
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    &__logo img {
+        height: 45px;
+    }
+
+    // Quitamos el menu en el movil
+    &__nav, &__icon--desktop {
+        display: none;
+    }
+
+    // Iconos al lao
+    &__icons {
+        display: flex;
+        gap: 15px;
+    }
+
+    &__icon {
+        color: $negro;
+    }
+
+    // PC
+    @media(min-width: 768px) {
+        // Enlaces
+        &__nav {
+            display: flex;
+            gap:25px;
+        }
+
+        &__link {
+            color: $negro;
+            text-decoration: none;
+            font-weight: bold;
+
+            // Active
+            &:hover, &--active {
+                color: $rojo;
+            }
+        }
+
+        // Ponemos el menu
+        &__icon--desktop {
+            display: block;
+        }
+
+        &__icon--mobile {
+            display: none;
+        }
+    }
+}
