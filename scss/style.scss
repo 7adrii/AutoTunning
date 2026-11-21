@@ -108,3 +108,26 @@ body {
         }
     }
 }
+
+// Catalogo
+.catalog {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 15px;
+
+    &__title {
+        font-family: $titulos;
+        margin-bottom: 25px;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+
+        @media(min-width: 768px) {
+            grid-template-columns: repeat(3, 1fr);
+            gap: 25px;
+        }
+    }
+}
