@@ -76,3 +76,35 @@ body {
         }
     }
 }
+
+// Contenido
+.hero {
+    background-color: $gris;
+    text-align: center;
+    padding: 60px 20px;
+
+    &__title {
+        font-family: $titulos;
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    &__button {
+        display: inline-block;
+        background-color: $rojo;
+        color: $blanco;
+        text-decoration: none;
+        padding: 12px 25px;
+        font-weight: bold;
+        border-radius: 5px;
+    }
+
+    // PC
+    @media(min-width: 768px) {
+        padding: 100px 20px;
+        
+        &__title {
+            font-size: 40px;
+        }
+    }
+}

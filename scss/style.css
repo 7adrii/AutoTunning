@@ -47,4 +47,32 @@ body {
   .header__icon--mobile {
     display: none;
   }
+}
+
+.hero {
+  background-color: #222222;
+  text-align: center;
+  padding: 60px 20px;
+}
+.hero__title {
+  font-family: "Montserrat", sans-serif;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+.hero__button {
+  display: inline-block;
+  background-color: #e50914;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 12px 25px;
+  font-weight: bold;
+  border-radius: 5px;
+}
+@media (min-width: 768px) {
+  .hero {
+    padding: 100px 20px;
+  }
+  .hero__title {
+    font-size: 40px;
+  }
 }/*# sourceMappingURL=style.css.map */
