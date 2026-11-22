@@ -229,4 +229,56 @@ body {
         object-fit: cover;
         border-radius: 4px;
     }
+
+    // Texto
+    &__title {
+        font-family: $titulos;
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    &__price {
+        color: $rojo;
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    // Botones - y +
+    &__actions {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    &__quantity {
+        display: flex;
+        align-items: center;
+        background-color: $gris;
+        border-radius: 4px;
+    }
+
+    &__qty-btn {
+        background: none;
+        border: none;
+        color: $blanco;
+        padding: 10px 15px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    &__qty-value {
+        padding: 0 10px;
+        font-weight: bold;
+    }
+
+    &__add-btn {
+        background-color: $rojo;
+        color: $blanco;
+        border: none;
+        padding: 12px 25px;
+        font-weight: bold;
+        border-radius: 4px;
+        cursor: pointer;
+    }
 }
