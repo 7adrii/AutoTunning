@@ -145,7 +145,7 @@ body {
 .product-detail {
   max-width: 1200px;
   margin: 0 auto;
-  padding: 30 px 15px;
+  padding: 30px 15px;
   display: grid;
   grid-template-columns: 1fr;
   gap: 25px;
@@ -176,12 +176,12 @@ body {
 @media (min-width: 768px) {
   .product-detail__thumbs {
     display: grid;
-    grid-template-columns: repear(3, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: 15px;
     margin-top: 15px;
   }
 }
-.product-detail__tumb {
+.product-detail__thumb {
   width: 100%;
   height: 90px;
   -o-object-fit: cover;
@@ -230,4 +230,10 @@ body {
   font-weight: bold;
   border-radius: 4px;
   cursor: pointer;
+}
+.product-detail__specifications {
+  padding-left: 20px;
+}
+.product-detail__specifications li {
+  margin-bottom: 8px;
 }/*# sourceMappingURL=style.css.map */
