@@ -1,0 +1,57 @@
+@use '../base/variables';
+@use '../base/mixins';
+
+.header {
+    background-color: variables.$blanco;
+    padding: 15px;
+
+    &__container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    &__logo img {
+        height: 45px;
+    }
+
+    &__nav, &__icon--desktop {
+        display: none;
+    }
+
+    &__icons {
+        display: flex;
+        gap: 15px;
+    }
+
+    &__icon {
+        color: variables.$negro;
+    }
+
+    @include mixins.desktop {
+        &__nav {
+            display: flex;
+            gap: 25px;
+        }
+
+        &__link {
+            color: variables.$negro;
+            text-decoration: none;
+            font-weight: bold;
+
+            &:hover, &--active {
+                color: variables.$rojo;
+            }
+        }
+
+        &__icon--desktop {
+            display: block;
+        }
+
+        &__icon--mobile {
+            display: none;
+        }
+    }
+}

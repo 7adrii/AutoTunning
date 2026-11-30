@@ -1,0 +1,8 @@
+@use '../base/variables';
+
+.footer {
+    background-color: variables.$gris;
+    text-align: center;
+    padding: 20px;
+    margin-top: auto;
+}
