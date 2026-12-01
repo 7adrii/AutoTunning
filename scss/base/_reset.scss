@@ -4,7 +4,7 @@ body {
     background-color: variables.$negro;
     color: variables.$blanco;
     font-family: variables.$texto;
-    min-height: 100vh;
+    min-height: 100px;
     display: flex;
     flex-direction: column;
 }

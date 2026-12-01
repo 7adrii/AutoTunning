@@ -2,7 +2,7 @@ body {
   background-color: #111111;
   color: #ffffff;
   font-family: "Open Sans", sans-serif;
-  min-height: 100vh;
+  min-height: 100px;
   display: flex;
   flex-direction: column;
 }
