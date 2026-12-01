@@ -1,0 +1,13 @@
+@use '../base/variables';
+
+.hero__button,
+.product-card__button,
+.product-detail__add-btn {
+    background-color: variables.$rojo;
+    color: variables.$blanco;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
