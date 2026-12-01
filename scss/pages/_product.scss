@@ -1,0 +1,108 @@
+@use '../base/variables';
+@use '../base/mixins';
+
+.product-detail {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 15px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+
+    @include mixins.desktop {
+        grid-template-columns: 1fr 1fr;
+        padding: 50px 15px;
+        gap: 40px;
+    }
+
+    &__main-img {
+        width: 100%;
+        height: 300px;
+        object-fit: cover;
+        border-radius: 6px;
+        display: block;
+
+        @include mixins.desktop {
+            height: 400px;
+        }
+    }
+
+    &__thumbs {
+        display: none;
+
+        @include mixins.desktop {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            margin-top: 15px;
+        }
+    }
+
+    &__thumb {
+        width: 100%;
+        height: 90px;
+        object-fit: cover;
+        border-radius: 4px;
+    }
+
+    &__title {
+        font-family: variables.$titulos;
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    &__price {
+        color: variables.$rojo;
+        font-size: 24px;
+        font-weight: bold;
+        margin-bottom: 20px;
+    }
+
+    &__actions {
+        display: flex;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    &__quantity {
+        display: flex;
+        align-items: center;
+        background-color: variables.$gris;
+        border-radius: 4px;
+    }
+
+    &__qty-btn {
+        background: none;
+        border: none;
+        color: variables.$blanco;
+        padding: 10px 15px;
+        font-size: 18px;
+        cursor: pointer;
+    }
+
+    &__qty-value {
+        padding: 0 10px;
+        font-weight: bold;
+    }
+
+    &__add-btn {
+        padding: 12px 25px;
+    }
+
+    &__description {
+        border-top: 1px solid variables.$gris;
+        padding-top: 20px;
+
+        p {
+            margin-bottom: 15px;
+        }
+    }
+
+    &__specifications {
+        padding-left: 20px;
+
+        li {
+            margin-bottom: 8px;
+        }
+    }
+}
